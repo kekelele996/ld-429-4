@@ -1,5 +1,5 @@
 import { ExhibitionStatus, FrameStyle, RoomType, VisitorStatus } from '../types/enums';
-import type { Artwork, Exhibition, GalleryRoom, GuideAnnotation, VisitorLog } from '../types';
+import type { Artwork, Comment, Exhibition, GalleryRoom, GuideAnnotation, VisitorLog } from '../types';
 import { DEFAULT_LIGHTING } from '../constants/lighting';
 
 const image = (seed: string) => `https://picsum.photos/seed/${seed}/1200/840`;
@@ -169,5 +169,96 @@ export const visitors: VisitorLog[] = [
     viewedArtworkIds: ['art-103'],
     currentRoomId: 'room-side',
     onlineStatus: VisitorStatus.Left,
+  },
+];
+
+export const comments: Comment[] = [
+  {
+    id: 'comment-1',
+    artworkId: 'art-101',
+    visitorId: 'visitor-a12',
+    visitorName: '小林',
+    content: '线条很克制，边缘的错位有种时间停滞的感觉。',
+    createdAt: new Date(Date.now() - 1000 * 60 * 12).toISOString(),
+  },
+  {
+    id: 'comment-2',
+    artworkId: 'art-101',
+    visitorId: 'visitor-b44',
+    visitorName: '观展人042',
+    content: '站在画前仿佛能闻到雨后的柏油路味道。',
+    createdAt: new Date(Date.now() - 1000 * 60 * 8).toISOString(),
+  },
+  {
+    id: 'comment-3',
+    artworkId: 'art-101',
+    visitorId: 'visitor-c77',
+    visitorName: '阿明',
+    content: '建筑线稿的留白处理得很妙，给想象留了空间。',
+    createdAt: new Date(Date.now() - 1000 * 60 * 3).toISOString(),
+  },
+  {
+    id: 'comment-4',
+    artworkId: 'art-102',
+    visitorId: 'visitor-a12',
+    visitorName: '小林',
+    content: '这把蓝色椅子像我奶奶家那把，很亲切。',
+    createdAt: new Date(Date.now() - 1000 * 60 * 10).toISOString(),
+  },
+  {
+    id: 'comment-5',
+    artworkId: 'art-102',
+    visitorId: 'visitor-d88',
+    visitorName: '艺术爱好者',
+    content: '色块的压缩让人感到一种压抑的宁静。',
+    createdAt: new Date(Date.now() - 1000 * 60 * 5).toISOString(),
+  },
+  {
+    id: 'comment-6',
+    artworkId: 'art-103',
+    visitorId: 'visitor-b44',
+    visitorName: '观展人042',
+    content: '长曝光般的笔触太绝了，静物仿佛在呼吸。',
+    createdAt: new Date(Date.now() - 1000 * 60 * 30).toISOString(),
+  },
+  {
+    id: 'comment-7',
+    artworkId: 'art-103',
+    visitorId: 'visitor-e99',
+    visitorName: '油画研习者',
+    content: '暗部的赭色用得真好，厚重又通透。',
+    createdAt: new Date(Date.now() - 1000 * 60 * 25).toISOString(),
+  },
+  {
+    id: 'comment-8',
+    artworkId: 'art-103',
+    visitorId: 'visitor-f00',
+    visitorName: '静静',
+    content: '在这幅画前站了五分钟，时间好像变慢了。',
+    createdAt: new Date(Date.now() - 1000 * 60 * 20).toISOString(),
+  },
+  {
+    id: 'comment-9',
+    artworkId: 'art-103',
+    visitorId: 'visitor-g11',
+    visitorName: '阿冉',
+    content: '失去边界的静物，像是记忆里的东西。',
+    createdAt: new Date(Date.now() - 1000 * 60 * 15).toISOString(),
+  },
+  {
+    id: 'comment-10',
+    artworkId: 'art-104',
+    visitorId: 'visitor-a12',
+    visitorName: '小林',
+    content: '我们的动线竟然变成了作品的一部分，太有意思了！',
+    createdAt: new Date(Date.now() - 1000 * 60 * 6).toISOString(),
+  },
+  {
+    id: 'comment-11',
+    artworkId: 'art-104',
+    visitorId: 'visitor-h22',
+    visitorName: '数据艺术家',
+    content: '线的密度对应停留时间，这个映射关系很优雅。',
+    createdAt: new Date(Date.now() - 1000 * 60 * 2).toISOString(),
   },
 ];

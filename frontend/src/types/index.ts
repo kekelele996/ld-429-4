@@ -1,4 +1,5 @@
 export * from './artwork';
+export * from './comment';
 export * from './enums';
 export * from './exhibition';
 export * from './guide';

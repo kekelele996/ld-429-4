@@ -5,6 +5,7 @@ import { useGalleryScene } from '../../hooks/useGalleryScene';
 import { ArtworkMount } from './ArtworkMount';
 import { LightingSetup } from './LightingSetup';
 import { NavigationController } from './NavigationController';
+import { ProximityDetector } from './ProximityDetector';
 import { RoomBuilder } from './RoomBuilder';
 
 export function GalleryScene() {
@@ -22,6 +23,7 @@ export function GalleryScene() {
         {artworks.map((artwork) => (
           <ArtworkMount key={artwork.id} artwork={artwork} onFocus={setActiveArtwork} />
         ))}
+        <ProximityDetector artworks={artworks} />
         <NavigationController />
       </Suspense>
     </Canvas>
